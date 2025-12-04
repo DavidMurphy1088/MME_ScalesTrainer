@@ -23,6 +23,11 @@
 		7BB793932B1B56FC004E2940 /* ToDo in Resources */ = {isa = PBXBuildFile; fileRef = 7BB793922B1B56FC004E2940 /* ToDo */; };
 		7BE7BAA22B43D796000B09C0 /* ScalesSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE7BAA12B43D796000B09C0 /* ScalesSettings.swift */; };
 		7BF4F8D52B101A41009DE7F1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B59A1692B0FEC7C000E0E4E /* Assets.xcassets */; };
+		7BF5A1022C0D0001006E9A01 /* PianoAudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF5A1012C0D0001006E9A01 /* PianoAudioRecorder.swift */; };
+		7BF5A1042C0D0001006E9A01 /* PianoTranscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF5A1032C0D0001006E9A01 /* PianoTranscriptionService.swift */; };
+		7BF5A1062C0D0001006E9A01 /* MIDIScoreWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF5A1052C0D0001006E9A01 /* MIDIScoreWriter.swift */; };
+		7BF5A1082C0D0001006E9A01 /* PianoTranscriptionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF5A1072C0D0001006E9A01 /* PianoTranscriptionViewModel.swift */; };
+		7BF5A10A2C0D0001006E9A01 /* PianoTranscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF5A1092C0D0001006E9A01 /* PianoTranscriptionView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -61,6 +66,11 @@
 		7BA8047B2B2D1234007FBE83 /* Scale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scale.swift; sourceTree = "<group>"; };
 		7BB793922B1B56FC004E2940 /* ToDo */ = {isa = PBXFileReference; lastKnownFileType = text; path = ToDo; sourceTree = "<group>"; };
 		7BE7BAA12B43D796000B09C0 /* ScalesSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScalesSettings.swift; sourceTree = "<group>"; };
+		7BF5A1012C0D0001006E9A01 /* PianoAudioRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoAudioRecorder.swift; sourceTree = "<group>"; };
+		7BF5A1032C0D0001006E9A01 /* PianoTranscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoTranscriptionService.swift; sourceTree = "<group>"; };
+		7BF5A1052C0D0001006E9A01 /* MIDIScoreWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIScoreWriter.swift; sourceTree = "<group>"; };
+		7BF5A1072C0D0001006E9A01 /* PianoTranscriptionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoTranscriptionViewModel.swift; sourceTree = "<group>"; };
+		7BF5A1092C0D0001006E9A01 /* PianoTranscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoTranscriptionView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -116,6 +126,7 @@
 				7B59A1692B0FEC7C000E0E4E /* Assets.xcassets */,
 				7B3FC9772B0B607E004A7987 /* Info.plist */,
 				7B66E83D2B13E5B300299C95 /* Models */,
+				7BF5A10B2C0D0001006E9A01 /* Audio */,
 				7B3FC9722B0B607E004A7987 /* Persistence.swift */,
 				7B3FC96F2B0B607E004A7987 /* Preview Content */,
 				7B3FC9742B0B607E004A7987 /* ScalesTrainer.xcdatamodeld */,
@@ -173,8 +184,20 @@
 				7B3FC96B2B0B607C004A7987 /* ScalesView.swift */,
 				7B2219302B23B09000F200EF /* SelectScaleView.swift */,
 				7BE7BAA12B43D796000B09C0 /* ScalesSettings.swift */,
+				7BF5A1092C0D0001006E9A01 /* PianoTranscriptionView.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		7BF5A10B2C0D0001006E9A01 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				7BF5A1012C0D0001006E9A01 /* PianoAudioRecorder.swift */,
+				7BF5A1032C0D0001006E9A01 /* PianoTranscriptionService.swift */,
+				7BF5A1052C0D0001006E9A01 /* MIDIScoreWriter.swift */,
+				7BF5A1072C0D0001006E9A01 /* PianoTranscriptionViewModel.swift */,
+			);
+			path = Audio;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -312,10 +335,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7BF5A1022C0D0001006E9A01 /* PianoAudioRecorder.swift in Sources */,
 				7BA804762B2C4508007FBE83 /* ExamResultView.swift in Sources */,
+				7BF5A10A2C0D0001006E9A01 /* PianoTranscriptionView.swift in Sources */,
 				7B3FC9732B0B607E004A7987 /* Persistence.swift in Sources */,
 				7BE7BAA22B43D796000B09C0 /* ScalesSettings.swift in Sources */,
+				7BF5A1062C0D0001006E9A01 /* MIDIScoreWriter.swift in Sources */,
+				7BF5A1082C0D0001006E9A01 /* PianoTranscriptionViewModel.swift in Sources */,
 				7B3FC96C2B0B607C004A7987 /* ScalesView.swift in Sources */,
+				7BF5A1042C0D0001006E9A01 /* PianoTranscriptionService.swift in Sources */,
 				7B3FC9762B0B607E004A7987 /* ScalesTrainer.xcdatamodeld in Sources */,
 				7BA8047C2B2D1234007FBE83 /* Scale.swift in Sources */,
 				7B3FC96A2B0B607C004A7987 /* ScalesTrainerApp.swift in Sources */,

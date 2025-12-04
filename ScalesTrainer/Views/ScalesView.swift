@@ -287,6 +287,7 @@ struct ScalesView: PianoUserProtocol, View {
     @State var rightHand = true
     @State private var isExamFlashing = false
     @State private var showMetronome = false
+    @State private var showAudioTranscriber = false
 
     let checkSize = 30.0
     let imageSize = 50.0
@@ -557,6 +558,15 @@ struct ScalesView: PianoUserProtocol, View {
                         }
                         .padding()
                     }
+                    
+                    Button(action: {
+                        showAudioTranscriber.toggle()
+                    }) {
+                        Text("Audio → MIDI").font(.title)
+                    }
+                    .customBlock()
+                    .padding()
+                    
 
                }
                 else {
@@ -638,6 +648,9 @@ struct ScalesView: PianoUserProtocol, View {
         }
         .sheet(isPresented: $model.showExamResults) {
             ExamResultsView(model: model)
+        }
+        .sheet(isPresented: $showAudioTranscriber) {
+            PianoTranscriptionView()
         }
         .onAppear() {
         }
